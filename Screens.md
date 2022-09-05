@@ -8,4 +8,4 @@
 
 **Todo Manager:** As the title already says, this is the screen where you get the right to manage (add, update, delete) all your todos.
 
-**Settings:* Contains configurations.
+**Settings:** Contains configurations.
